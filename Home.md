@@ -1,1 +1,1 @@
-Welcome to the sample-documents wiki!
+Welcome to my sample page!
